@@ -16,6 +16,8 @@
       --yellow-ink: #3b2f00;
       --mint: #dcfce7;
       --mint-border: #86efac;
+      --amber-bg: #fef9c3;
+      --amber-border: #facc15;
       --border: #e9d5ff;
       --shadow: 0 8px 22px rgba(46, 16, 101, 0.08);
     }
@@ -80,7 +82,7 @@
     .hero h1 {
       font-size: 23px;
       line-height: 1.22;
-      color: var(--ink);
+            color: var(--ink);
       margin-bottom: 8px;
     }
 
@@ -134,10 +136,28 @@
       border-radius: 18px;
       padding: 16px;
       box-shadow: var(--shadow);
+      margin-bottom: 14px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .full-pack-box {
+      background: var(--amber-bg);
+      border: 2px solid var(--amber-border);
+      border-radius: 18px;
+      padding: 16px;
+      box-shadow: var(--shadow);
       margin-bottom: 18px;
       display: flex;
       flex-direction: column;
       gap: 12px;
+    }
+
+    .full-pack-box p {
+      font-size: 13.5px;
+      color: var(--yellow-ink);
+      margin-top: 4px;
     }
 
     .section-head {
@@ -199,8 +219,13 @@
       color: #166534;
     }
 
+    .full-pack-box .tag {
+      color: #854d0e;
+    }
+
     .card h3,
-    .bonus-box h3 {
+    .bonus-box h3,
+    .full-pack-box h3 {
       font-size: 17px;
       line-height: 1.25;
       color: var(--ink);
@@ -230,6 +255,11 @@
       box-shadow: 0 4px 0 #14532d;
     }
 
+    .full-pack-box .btn {
+      background: #d97706;
+      box-shadow: 0 4px 0 #92400e;
+    }
+
     .footer {
       margin-top: 22px;
       text-align: center;
@@ -254,94 +284,5 @@
       <span class="blink-dot" aria-hidden="true"></span>
       <div class="save-tip-text">
         <strong>Atenção:</strong> Salve este link nos favoritos ou na tela inicial do seu celular para acessar sempre que quiser.
-      </div>
-      <span class="blink-dot" aria-hidden="true"></span>
-    </div>
-
-    <!-- BÔNUS SEPARADO -->
-    <section class="bonus-box">
-      <div>
-        <div class="tag">Bônus Exclusivo</div>
-        <h3>Material Bônus em PDF</h3>
-      </div>
-      <a class="btn" href="https://drive.google.com/file/d/1lhQ82dJ-_qm5SQ3aIMKyo29C0IsMzA5r/view?usp=drivesdk" target="_blank" rel="noopener">ABRIR BÔNUS</a>
-    </section>
-
-    <div class="section-head">
-      <h2>Módulos</h2>
-      <span>8 módulos • PDF</span>
-    </div>
-
-    <!-- MÓDULOS 1 A 8 -->
-    <main class="grid">
-      <article class="card">
-        <div>
-          <div class="tag">Módulo 01</div>
-          <h3>Módulo 1</h3>
-        </div>
-        <a class="btn" href="https://drive.google.com/file/d/1GJCPejSSYyfDP8SvvhOpEdXBE7g3ey1D/view?usp=drivesdk" target="_blank" rel="noopener">ACESSAR PDF</a>
-      </article>
-
-      <article class="card">
-        <div>
-          <div class="tag">Módulo 02</div>
-          <h3>Módulo 2</h3>
-        </div>
-        <a class="btn" href="https://drive.google.com/file/d/1dy5Uu1ktMvACmKu9GjSa2iM-7wbWxE-2/view?usp=drivesdk" target="_blank" rel="noopener">ACESSAR PDF</a>
-      </article>
-
-      <article class="card">
-        <div>
-          <div class="tag">Módulo 03</div>
-          <h3>Módulo 3</h3>
-        </div>
-        <a class="btn" href="https://drive.google.com/file/d/1UMZbD6bz6NKM-bhq_pThsTlwQ862h0az/view?usp=drivesdk" target="_blank" rel="noopener">ACESSAR PDF</a>
-      </article>
-
-      <article class="card">
-        <div>
-          <div class="tag">Módulo 04</div>
-          <h3>Módulo 4</h3>
-        </div>
-        <a class="btn" href="https://drive.google.com/file/d/17n0ztg-28kiPAQXYTzbbfO6ARP4GR4Bz/view?usp=drivesdk" target="_blank" rel="noopener">ACESSAR PDF</a>
-      </article>
-
-      <article class="card">
-        <div>
-          <div class="tag">Módulo 05</div>
-          <h3>Módulo 5</h3>
-        </div>
-        <a class="btn" href="https://drive.google.com/file/d/1C7YxL_pFz0fyWJyVzAsIFlpempycZ8lO/view?usp=drivesdk" target="_blank" rel="noopener">ACESSAR PDF</a>
-      </article>
-
-      <article class="card">
-        <div>
-          <div class="tag">Módulo 06</div>
-          <h3>Módulo 6</h3>
-        </div>
-        <a class="btn" href="https://drive.google.com/file/d/1_6Ksvzb6DYQxYiFvB-zEae1AuayUGsDJ/view?usp=drivesdk" target="_blank" rel="noopener">ACESSAR PDF</a>
-      </article>
-
-      <article class="card">
-        <div>
-          <div class="tag">Módulo 07</div>
-          <h3>Módulo 7</h3>
-        </div>
-        <a class="btn" href="https://drive.google.com/file/d/1v3KDptrssi0OnUeEhau9jOCs448oGjki/view?usp=drivesdk" target="_blank" rel="noopener">ACESSAR PDF</a>
-      </article>
-
-      <article class="card">
-        <div>
-          <div class="tag">Módulo 08</div>
-          <h3>Módulo 8</h3>
-        </div>
-        <a class="btn" href="https://drive.google.com/file/d/1tbsLiaLD4MrY4rs4sm6OfKJy8kAtrRfK/view?usp=drivesdk" target="_blank" rel="noopener">ACESSAR PDF</a>
-      </article>
-    </main>
-
-    <footer class="footer">
-      Material em PDF para impressão doméstica e acompanhamento escolar.
-    </footer>
-  </div>
-</body>
-</html>
+        
+                 
