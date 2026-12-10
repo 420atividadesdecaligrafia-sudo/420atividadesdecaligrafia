@@ -103,6 +103,18 @@
       margin-bottom: 18px;
     }
 
+    .bonus-box {
+      background: var(--mint);
+      border: 2px solid var(--mint-border);
+      border-radius: 18px;
+      padding: 16px;
+      box-shadow: var(--shadow);
+      margin-bottom: 18px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
     .section-head {
       display: flex;
       justify-content: space-between;
@@ -129,7 +141,7 @@
     .grid {
       display: grid;
       grid-template-columns: 1fr;
-      gap: 14px;
+      gap: 12px;
     }
 
     @media (min-width: 520px) {
@@ -142,33 +154,12 @@
       background: var(--card);
       border: 2px solid var(--border);
       border-radius: 18px;
-      padding: 14px;
+      padding: 15px;
       box-shadow: var(--shadow);
       display: flex;
       flex-direction: column;
       justify-content: space-between;
       gap: 12px;
-    }
-
-    .card.bonus {
-      background: var(--mint);
-      border: 2px solid var(--mint-border);
-    }
-
-    .cover-wrap {
-      width: 100%;
-      aspect-ratio: 3 / 4;
-      border-radius: 12px;
-      overflow: hidden;
-      background: #f8fafc;
-      border: 1.5px solid #e2e8f0;
-    }
-
-    .cover-wrap img {
-      width: 100%;
-      height: 100%;
-      object-fit: cover;
-      display: block;
     }
 
     .tag {
@@ -179,21 +170,16 @@
       letter-spacing: 0.4px;
     }
 
-    .card.bonus .tag {
+    .bonus-box .tag {
       color: #166534;
     }
 
-    .card h3 {
-      font-size: 16px;
+    .card h3,
+    .bonus-box h3 {
+      font-size: 17px;
       line-height: 1.25;
       color: var(--ink);
       margin-top: 3px;
-    }
-
-    .card p {
-      font-size: 13px;
-      color: var(--muted);
-      margin-top: 4px;
     }
 
     .btn {
@@ -214,7 +200,7 @@
       transform: translateY(2px);
     }
 
-    .card.bonus .btn {
+    .bonus-box .btn {
       background: #15803d;
       box-shadow: 0 4px 0 #14532d;
     }
@@ -238,150 +224,89 @@
     <header class="hero">
       <div class="pill">ACESSO LIBERADO • PRATICANDO CALIGRAFIA</div>
       <h1>Seu Kit de Atividades em PDF</h1>
-      <p>Escolha o módulo abaixo, abra os arquivos e imprima quantas vezes quiser no ritmo da criança.</p>
+      <p>Escolha o módulo abaixo, abra os arquivos e imprima quantas vezes quiser.</p>
     </header>
 
     <div class="save-tip">
-      <strong>Dica:</strong> Salve este link nos favoritos ou na tela inicial do seu celular para voltar sempre que quiser imprimir novas folhas.
+      <strong>Dica:</strong> Salve este link nos favoritos ou na tela inicial do seu celular para acessar sempre que quiser.
     </div>
+
+    <!-- BÔNUS SEPARADO -->
+    <section class="bonus-box">
+      <div>
+        <div class="tag">Bônus Exclusivo</div>
+        <h3>Material Bônus em PDF</h3>
+      </div>
+      <a class="btn" href="https://drive.google.com/file/d/1lhQ82dJ-_qm5SQ3aIMKyo29C0IsMzA5r/view?usp=drivesdk" target="_blank" rel="noopener">ABRIR BÔNUS</a>
+    </section>
 
     <div class="section-head">
-      <h2>Módulos e Bônus</h2>
-      <span>9 blocos • PDF</span>
+      <h2>Módulos</h2>
+      <span>8 módulos • PDF</span>
     </div>
 
+    <!-- MÓDULOS 1 A 8 -->
     <main class="grid">
-      <!-- BÔNUS -->
-      <article class="card bonus">
-        <div>
-          <div class="cover-wrap">
-            <img src="544326a41018da1d1802dd63a912546721d0fd9264f7c5ca3c9615a0cf93d8d6.png" alt="Bônus" />
-          </div>
-          <div style="margin-top: 10px;">
-            <div class="tag">Bônus</div>
-            <h3>Bloco Bônus</h3>
-            <p>Material extra em PDF para complementar as atividades.</p>
-          </div>
-        </div>
-        <a class="btn" href="https://drive.google.com/file/d/1lhQ82dJ-_qm5SQ3aIMKyo29C0IsMzA5r/view?usp=drivesdk" target="_blank" rel="noopener">ABRIR BÔNUS</a>
-      </article>
-
-      <!-- MÓDULO 1 -->
       <article class="card">
         <div>
-          <div class="cover-wrap">
-            <img src="Screenshot_20261209-194119.jpg" alt="Módulo 01" />
-          </div>
-          <div style="margin-top: 10px;">
-            <div class="tag">Módulo 01</div>
-            <h3>Módulo 01</h3>
-            <p>Folhas em PDF para imprimir e praticar.</p>
-          </div>
+          <div class="tag">Módulo 01</div>
+          <h3>Módulo 1</h3>
         </div>
         <a class="btn" href="https://drive.google.com/file/d/1GJCPejSSYyfDP8SvvhOpEdXBE7g3ey1D/view?usp=drivesdk" target="_blank" rel="noopener">ACESSAR PDF</a>
       </article>
 
-      <!-- MÓDULO 2 -->
       <article class="card">
         <div>
-          <div class="cover-wrap">
-            <img src="Screenshot_20261209-194050.jpg" alt="Módulo 02" />
-          </div>
-          <div style="margin-top: 10px;">
-            <div class="tag">Módulo 02</div>
-            <h3>Módulo 02</h3>
-            <p>Folhas em PDF para imprimir e praticar.</p>
-          </div>
+          <div class="tag">Módulo 02</div>
+          <h3>Módulo 2</h3>
         </div>
         <a class="btn" href="https://drive.google.com/file/d/1dy5Uu1ktMvACmKu9GjSa2iM-7wbWxE-2/view?usp=drivesdk" target="_blank" rel="noopener">ACESSAR PDF</a>
       </article>
 
-      <!-- MÓDULO 3 -->
       <article class="card">
         <div>
-          <div class="cover-wrap">
-            <img src="Screenshot_20261209-194203.jpg" alt="Módulo 03" />
-          </div>
-          <div style="margin-top: 10px;">
-            <div class="tag">Módulo 03</div>
-            <h3>Módulo 03</h3>
-            <p>Folhas em PDF para imprimir e praticar.</p>
-          </div>
+          <div class="tag">Módulo 03</div>
+          <h3>Módulo 3</h3>
         </div>
         <a class="btn" href="https://drive.google.com/file/d/1UMZbD6bz6NKM-bhq_pThsTlwQ862h0az/view?usp=drivesdk" target="_blank" rel="noopener">ACESSAR PDF</a>
       </article>
 
-      <!-- MÓDULO 4 -->
       <article class="card">
         <div>
-          <div class="cover-wrap">
-            <img src="Screenshot_20261209-194039.jpg" alt="Módulo 04" />
-          </div>
-          <div style="margin-top: 10px;">
-            <div class="tag">Módulo 04</div>
-            <h3>Módulo 04</h3>
-            <p>Folhas em PDF para imprimir e praticar.</p>
-          </div>
+          <div class="tag">Módulo 04</div>
+          <h3>Módulo 4</h3>
         </div>
         <a class="btn" href="https://drive.google.com/file/d/17n0ztg-28kiPAQXYTzbbfO6ARP4GR4Bz/view?usp=drivesdk" target="_blank" rel="noopener">ACESSAR PDF</a>
       </article>
 
-      <!-- MÓDULO 5 -->
       <article class="card">
         <div>
-          <div class="cover-wrap">
-            <img src="Screenshot_20261209-200640.jpg" alt="Módulo 05" />
-          </div>
-          <div style="margin-top: 10px;">
-            <div class="tag">Módulo 05</div>
-            <h3>Módulo 05</h3>
-            <p>Folhas em PDF para imprimir e praticar.</p>
-          </div>
+          <div class="tag">Módulo 05</div>
+          <h3>Módulo 5</h3>
         </div>
         <a class="btn" href="https://drive.google.com/file/d/1C7YxL_pFz0fyWJyVzAsIFlpempycZ8lO/view?usp=drivesdk" target="_blank" rel="noopener">ACESSAR PDF</a>
       </article>
 
-      <!-- MÓDULO 6 -->
       <article class="card">
         <div>
-          <div class="cover-wrap">
-            <img src="Screenshot_20261209-194219.jpg" alt="Módulo 06" />
-          </div>
-          <div style="margin-top: 10px;">
-            <div class="tag">Módulo 06</div>
-            <h3>Módulo 06</h3>
-            <p>Folhas em PDF para imprimir e praticar.</p>
-          </div>
+          <div class="tag">Módulo 06</div>
+          <h3>Módulo 6</h3>
         </div>
         <a class="btn" href="https://drive.google.com/file/d/1_6Ksvzb6DYQxYiFvB-zEae1AuayUGsDJ/view?usp=drivesdk" target="_blank" rel="noopener">ACESSAR PDF</a>
       </article>
 
-      <!-- MÓDULO 7 -->
       <article class="card">
         <div>
-          <div class="cover-wrap">
-            <img src="Screenshot_20261209-194151.jpg" alt="Módulo 07" />
-          </div>
-          <div style="margin-top: 10px;">
-            <div class="tag">Módulo 07</div>
-            <h3>Módulo 07</h3>
-            <p>Folhas em PDF para imprimir e praticar.</p>
-          </div>
+          <div class="tag">Módulo 07</div>
+          <h3>Módulo 7</h3>
         </div>
         <a class="btn" href="https://drive.google.com/file/d/1v3KDptrssi0OnUeEhau9jOCs448oGjki/view?usp=drivesdk" target="_blank" rel="noopener">ACESSAR PDF</a>
       </article>
 
-      <!-- MÓDULO 8 -->
       <article class="card">
         <div>
-          <div class="cover-wrap">
-            <img src="Screenshot_20261209-194134.jpg" alt="Módulo 08" />
-          </div>
-          <div style="margin-top: 10px;">
-            <div class="tag">Módulo 08</div>
-            <h3>Módulo 08</h3>
-            <p>Folhas em PDF para imprimir e praticar.</p>
-          </div>
+          <div class="tag">Módulo 08</div>
+          <h3>Módulo 8</h3>
         </div>
         <a class="btn" href="https://drive.google.com/file/d/1tbsLiaLD4MrY4rs4sm6OfKJy8kAtrRfK/view?usp=drivesdk" target="_blank" rel="noopener">ACESSAR PDF</a>
       </article>
