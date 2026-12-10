@@ -1,0 +1,290 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Praticando Caligrafia e Aprendizado</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Chewy&family=Fredoka:wght@500;600;700&family=Nunito:wght@400;600;700;800&family=Patrick+Hand&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#12305c;--ink:#1c2a44;--muted:#6b7488;--green:#2f9e5b;--blue:#cfe3f7;--yellow:#fbe7a1;--bg:#fbf8f1;--line:#e7e1d3;--card:#fff}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:'Nunito',system-ui,sans-serif;color:var(--ink);background-color:var(--bg);
+ background-image:radial-gradient(circle,rgba(140,185,230,.38) 2.2px,transparent 2.7px),radial-gradient(circle,rgba(247,206,92,.42) 2.2px,transparent 2.7px);
+ background-size:64px 64px,64px 64px;background-position:0 0,32px 32px;padding-bottom:110px}
+h1,h2,h3{margin:0}
+.hand{font-family:'Patrick Hand','Nunito',cursive;font-weight:400}
+button{font-family:inherit;cursor:pointer;color:inherit}
+a{color:inherit}
+svg{width:1em;height:1em;stroke:currentColor;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;flex:none}
+.wrap{max-width:1000px;margin:0 auto;padding:0 20px}
+header{background:rgba(255,246,251,.96);border-bottom:3px solid #f4c4dd;position:sticky;top:0;z-index:30;backdrop-filter:blur(6px)}
+.top{display:flex;align-items:center;gap:12px;padding:12px 0}
+.logo{width:50px;height:50px;border-radius:50% 50% 50% 14px;background:#e0549a;transform:rotate(-6deg);box-shadow:0 3px 0 #a52f6f;color:#fff;display:grid;place-items:center;font-size:26px}
+.top .t{flex:1;min-width:0}
+.top .t b{font-family:'Chewy','Fredoka',cursive;font-weight:400;font-size:27px;line-height:1.05;display:block;letter-spacing:.02em;color:#5a2fa3}
+.top .t small{font-family:'Fredoka';font-weight:600;font-size:14px;letter-spacing:.02em;color:#7b4fc9}
+.label{display:inline-block;font-weight:800;font-size:13px;letter-spacing:.1em;color:var(--green);text-transform:uppercase}
+.banner{display:inline-block;background:#7b4fc9;color:#fff;font-family:'Fredoka';font-weight:500;font-size:clamp(17px,4.6vw,26px);letter-spacing:.03em;line-height:1.2;padding:14px 30px;max-width:100%;clip-path:polygon(0 8%,3% 0,8% 6%,14% 0,22% 5%,30% 0,40% 6%,50% 0,60% 5%,70% 0,80% 6%,90% 0,96% 5%,100% 0,98% 50%,100% 100%,92% 94%,84% 100%,72% 95%,60% 100%,48% 94%,36% 100%,24% 95%,12% 100%,5% 94%,0 100%,2% 50%)}
+.hero{padding:26px 0 8px}
+.hero h1{font-family:'Fredoka';font-weight:700;font-size:clamp(30px,7vw,48px);line-height:1.12;margin:22px 0 14px;color:#5a2fa3}
+.hero h1 em{font-style:normal;color:#d63f8c;background:linear-gradient(transparent 62%,#ffe3f0 62%)}
+.hero p{font-size:19px;line-height:1.6;color:var(--muted);margin:0 0 6px;max-width:600px}
+.stats{display:flex;flex-wrap:wrap;gap:12px 24px;font-weight:800;font-size:18px;color:#5a2fa3;margin-bottom:22px}
+.stats span{display:flex;align-items:center;gap:8px}.stats svg{color:#d63f8c;font-size:26px}
+.search{position:relative;margin:26px 0 4px}
+.search svg{position:absolute;left:20px;top:50%;transform:translateY(-50%);font-size:24px}
+.search input{width:100%;font:700 18px 'Nunito';padding:19px 20px 19px 56px;border:3px solid #7b4fc9;border-radius:24px;background:#fff;color:var(--ink);outline:none}
+section{padding:26px 0 6px}
+.sec-h{display:flex;justify-content:space-between;align-items:baseline;gap:10px;margin-bottom:18px}
+.sec-h h2{font-family:'Patrick Hand';font-weight:400;font-size:38px;line-height:1;position:relative;display:inline-block;padding-bottom:6px}
+.sec-h h2::after{content:"";position:absolute;left:0;right:-6px;bottom:0;height:5px;border-radius:5px;background:var(--green);transform:rotate(-.8deg)}
+.sec-h span{color:var(--muted);font-weight:700;font-size:17px}
+.bonus{display:flex;gap:18px;align-items:center;background:#fffbe8;border:3px dashed #e0b83a;border-radius:30px;padding:18px;cursor:pointer;position:relative}
+.bonus img{width:130px;border-radius:12px;box-shadow:0 6px 18px rgba(0,0,0,.18);transform:rotate(-2deg);flex:none}
+.bonus .label{color:#b78500}
+.bonus h3{font-family:'Fredoka';font-size:23px;line-height:1.15;margin:4px 0 6px;color:var(--navy)}
+.bonus p{margin:0 0 10px;color:var(--muted);font-size:15.5px;line-height:1.45}
+.pill{display:inline-flex;align-items:center;gap:6px;background:#fff;border:2px solid var(--line);border-radius:999px;padding:6px 14px;font-weight:800;font-size:14px}
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:26px 18px}
+@media(min-width:760px){.grid{grid-template-columns:repeat(4,1fr)}}
+.paper{position:relative;background:var(--card);border-radius:14px;padding:12px 12px 14px;box-shadow:0 8px 22px rgba(18,48,92,.12);cursor:pointer}
+.paper:nth-child(even){transform:rotate(.7deg)}.paper:nth-child(odd){transform:rotate(-.6deg)}
+.paper::before{content:"";position:absolute;top:-10px;left:50%;width:34%;height:20px;transform:translateX(-50%) rotate(-1.5deg);background:rgba(251,222,128,.85);z-index:2}
+.paper .cov{position:relative;border-radius:8px;overflow:hidden;border:1px solid var(--line);aspect-ratio:700/990;background:#f3efe4}
+.paper .cov img{width:100%;height:100%;object-fit:cover;display:block}
+.heart{position:absolute;right:8px;bottom:8px;width:46px;height:46px;border-radius:50%;border:0;background:#fff;box-shadow:0 3px 10px rgba(0,0,0,.2);display:grid;place-items:center;font-size:23px;z-index:3}
+.heart.on{color:#e0457b}.heart.on svg{fill:#e0457b}
+.paper .meta{margin-top:12px}
+.paper h3{font-family:'Fredoka';font-weight:600;font-size:19px;line-height:1.15;color:var(--navy);margin-top:2px}
+.paper.done .cov::after{content:"✓ Feito";position:absolute;top:8px;left:8px;background:var(--green);color:#fff;font:800 12px 'Nunito';padding:4px 10px;border-radius:999px}
+.empty{text-align:center;font-weight:800;padding:34px 18px;border:3px dashed var(--line);border-radius:24px;background:#fff;color:var(--muted)}
+.hide{display:none!important}
+.back{display:inline-flex;align-items:center;gap:8px;border:0;background:#fff;border:2px solid var(--line);border-radius:999px;padding:9px 18px;font-weight:800;font-size:16px;margin:20px 0 16px}
+.det h1{font-family:'Fredoka';font-weight:700;font-size:clamp(30px,7vw,46px);line-height:1.1;color:var(--navy);margin:6px 0 14px}
+.sum{list-style:none;padding:0;margin:0 0 6px;display:grid;gap:10px;max-width:640px}
+.sum li{display:flex;gap:12px;align-items:flex-start;font-weight:700;font-size:18px;line-height:1.45;background:#fff;border:2px solid var(--line);border-radius:18px;padding:12px 16px}
+.sum li b{flex:none;width:30px;height:30px;border-radius:50%;background:var(--navy);color:#fff;display:grid;place-items:center;font:600 15px 'Fredoka'}
+.strip{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding:12px 4px 22px;margin:0 -20px;padding-left:20px;padding-right:20px}
+.strip figure{margin:0;flex:0 0 min(64vw,270px);scroll-snap-align:start;background:#fff;border-radius:12px;padding:10px;box-shadow:0 8px 22px rgba(18,48,92,.12);position:relative;cursor:zoom-in}
+.strip figure:nth-child(even){transform:rotate(.6deg)}.strip figure:nth-child(odd){transform:rotate(-.5deg)}
+.strip figure::before{content:"";position:absolute;top:-9px;left:50%;width:30%;height:18px;transform:translateX(-50%);background:rgba(251,222,128,.85);z-index:2}
+.strip img{width:100%;display:block;border-radius:6px;border:1px solid var(--line);aspect-ratio:700/990;object-fit:cover}
+.strip figcaption{text-align:center;font-weight:800;font-size:14px;color:var(--muted);padding-top:8px}
+.hint{color:var(--muted);font-weight:700;font-size:15px;margin:-4px 0 0}
+.actions{display:flex;flex-wrap:wrap;gap:12px;margin:8px 0 24px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;border:3px solid var(--navy);background:var(--navy);color:#fff;font:700 18px 'Fredoka';border-radius:20px;padding:15px 24px;text-decoration:none}
+.btn.light{background:#fff;color:var(--navy)}.btn.green{background:var(--green);border-color:var(--green)}
+.btn[aria-disabled=true]{opacity:.5;pointer-events:none}
+.btn svg{font-size:22px}
+.pn{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:6px}
+.pn button{border:2px solid var(--line);background:#fff;border-radius:18px;padding:12px 14px;text-align:left;font-weight:800}
+.pn button small{display:block;color:var(--muted);font-size:12px;letter-spacing:.1em}
+.pn button:last-child{text-align:right}
+.tools{display:grid;gap:20px}
+@media(min-width:760px){.tools{grid-template-columns:repeat(3,1fr)}}
+.tool{background:#fff;border:3px solid var(--line);border-radius:26px;padding:20px}
+.tool h3{font-family:'Fredoka';font-size:22px;color:var(--navy);margin-bottom:10px}
+.tool ul{list-style:none;margin:0;padding:0}
+.tool li{padding:7px 0;font-weight:700;font-size:16.5px}
+.tool label{display:flex;gap:12px;align-items:center}
+.tool input[type=checkbox]{width:26px;height:26px;accent-color:var(--green)}
+.stars{display:grid;grid-template-columns:repeat(7,1fr);gap:6px;margin:12px 0}
+.stars button{width:100%;aspect-ratio:1;border:2px solid var(--line);border-radius:12px;background:#fff;font-size:20px;filter:grayscale(1) opacity(.4);padding:0}
+.stars button.on{filter:none;background:var(--yellow);border-color:#e0b83a}
+.stars small{display:block;text-align:center;font-weight:800;font-size:11px;color:var(--muted)}
+.mini{border:2px solid var(--line);background:#fff;border-radius:14px;padding:9px 16px;font-weight:800;margin-top:10px}
+.bar{position:fixed;left:50%;bottom:16px;transform:translateX(-50%);width:min(calc(100% - 28px),560px);background:var(--navy);border-radius:34px;padding:10px;display:grid;grid-template-columns:repeat(4,1fr);gap:4px;z-index:40;box-shadow:0 10px 30px rgba(18,48,92,.35)}
+.bar button{border:0;background:none;color:#a9b8d4;border-radius:26px;padding:9px 4px 8px;display:grid;justify-items:center;gap:3px;font-weight:800;font-size:15px}
+.bar button svg{font-size:30px}
+.bar button.on{background:#294877;color:#fff}
+dialog{border:0;border-radius:20px;padding:12px;max-width:min(94vw,520px);background:#fff}
+dialog::backdrop{background:rgba(10,20,40,.7)}
+dialog img{width:100%;display:block;border-radius:8px}
+.lb{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-top:10px}
+.lb button{border:0;background:var(--navy);color:#fff;border-radius:14px;padding:10px 16px;font-weight:800}
+.lb span{font-weight:800;color:var(--muted)}
+footer{text-align:center;color:var(--muted);font-weight:700;font-size:14px;padding:40px 20px 10px}
+</style>
+</head>
+<body>
+<header><div class="wrap top">
+ <div class="logo" data-i="pencil"></div>
+ <div class="t"><b id="ttl">Praticando Caligrafia</b><small>e Aprendizado</small></div>
+</div></header>
+
+<main class="wrap">
+<div id="v-home">
+ <div class="hero">
+  <span class="banner">PRATICANDO CALIGRAFIA E APRENDIZADO</span>
+  <h1>Treine a letra e <em>aprenda brincando</em>, um módulo de cada vez</h1>
+  <p>Cada módulo tem a capa, uma prévia das folhas e o PDF pronto para imprimir. Escolha um e comece!</p>
+ </div>
+
+ <section id="bonusSec">
+  <div class="sec-h"><h2>Seu bônus aqui</h2><span>presente</span></div>
+  <div class="bonus" data-go="#/bonus">
+   <img src="img/bonus-capa.jpg" alt="Capa do bônus">
+   <div><span class="label">🎁 Você ganhou!</span>
+   <h3>Treine sua Mente: Ginástica Mental Infantil</h3>
+   <p>Jogos e atividades para desenvolver memória, atenção, criatividade e raciocínio.</p>
+   <span class="pill" id="bonusPill">🎁 Toque para abrir</span></div>
+  </div>
+ </section>
+
+ <section id="modulos">
+  <div class="sec-h"><h2>Os módulos</h2><span id="modC">8 módulos</span></div>
+  <div class="grid" id="grid"></div>
+  <div class="empty hide" id="none">Nenhum módulo encontrado. Tente outra palavra 🙈</div>
+ </section>
+</div>
+
+<div id="v-tools" class="hide"><section>
+ <div class="sec-h"><h2>Ferramentas</h2><span>3 ajudantes</span></div>
+ <div class="tools">
+  <div class="tool"><h3>✅ Rotina de 10 minutos</h3>
+   <ul id="rot"><li><label><input type="checkbox">Lugar tranquilo e com boa luz</label></li><li><label><input type="checkbox">Lápis apontado e borracha</label></li><li><label><input type="checkbox">Sentar com as costas retas</label></li><li><label><input type="checkbox">Treinar 1 folha com calma</label></li><li><label><input type="checkbox">Elogiar o esforço!</label></li></ul>
+   <button class="mini" id="rotClr">Limpar para amanhã</button></div>
+  <div class="tool"><h3>⭐ Quadro de estrelinhas</h3><div style="font-weight:700;color:var(--muted)">Toque no dia em que treinou.</div>
+   <div class="stars" id="stars"></div><b id="starC">0 estrelas</b></div>
+  <div class="tool"><h3>🖨️ Dicas de impressão</h3>
+   <ul><li>📄 Papel A4, tamanho real (100%)</li><li>🖤 Pode imprimir em preto e branco</li><li>🔁 Imprima quantas vezes quiser</li><li>📎 Monte um caderninho com as folhas</li></ul></div>
+ </div>
+</section></div>
+
+<div id="v-saved" class="hide"><section>
+ <div class="sec-h"><h2>Salvos</h2><span id="savC">0 salvos</span></div>
+ <div class="grid" id="gridS"></div>
+ <div class="empty hide" id="savNone">Nada salvo ainda. Toque no coração de um módulo para guardar aqui 💙</div>
+</section></div>
+
+<div id="v-det" class="hide det"></div>
+</main>
+<footer>© 2026 Praticando Caligrafia e Aprendizado • Material para uso pessoal</footer>
+
+<nav class="bar">
+ <button data-go="#/" data-k="home"><i data-i="home"></i>Início</button>
+ <button data-go="#/guia" data-k="guia"><i data-i="book"></i>Guia</button>
+ <button data-go="#/ferramentas" data-k="tools"><i data-i="tool"></i>Ferramentas</button>
+ <button data-go="#/salvos" data-k="saved"><i data-i="heart"></i>Salvos</button>
+</nav>
+<dialog id="lb"></dialog>
+
+<script>
+const PDF_BONUS="bonus-00.pdf";
+const MODS=[
+{id:"coordenacao",t:"Coordenação Motora",pg:60,pdf:"modulo-01.pdf",p:[2,12,21,31,41,50],
+ r:["Folhas de pontilhado para fortalecer a mão.","Treino de traços e caminhos para controlar o lápis.","Comece por aqui, antes das letras!"]},
+{id:"alfabeto",t:"Alfabeto Cursivo",pg:54,pdf:"modulo-02.pdf",p:[2,11,19,28,37,45],
+ r:["Letras maiúsculas e minúsculas, passo a passo.","Cada letra com pontilhado e linhas guia.","Um ritmo de cada vez, letra por letra."]},
+{id:"silabario",t:"Silabário Cursivo",pg:35,pdf:"modulo-03.pdf",p:[2,8,13,18,24,30],
+ r:["Juntar sílabas e escrever as primeiras palavras.","Treino com sílabas simples e complexas.","Do traço solto até a palavra inteira."]},
+{id:"caderno",t:"Caderno Prático",pg:60,pdf:"modulo-04.pdf",p:[2,12,21,31,41,50],
+ r:["Firmar o traço e escrever com mais ritmo.","Linhas de cópia para treinar todo dia.","Um caderninho para praticar sem pressa."]},
+{id:"frases",t:"Frases Cursivas",pg:50,pdf:"modulo-05.pdf",p:[2,10,18,26,34,42],
+ r:["Legibilidade e fluidez em frases completas.","Copie a frase modelo e depois repita.","A letra fica mais bonita a cada linha."]},
+{id:"producao",t:"Produção de Frases",pg:25,pdf:"modulo-06.pdf",p:[2,6,10,14,17,21],
+ r:["Atividades que estimulam a criatividade.","Monte frases a partir de figuras e sílabas.","Escrever também é inventar!"]},
+{id:"situacoes",t:"Situações e Problemas",pg:65,pdf:"modulo-07.pdf",p:[2,12,23,34,44,54],
+ r:["Matemática do 1º ano com desenhos e historinhas.","Aprender contas resolvendo situações do dia a dia.","Pense, conte e escreva a resposta."]},
+{id:"matematica",t:"Matemática 2º Ano",pg:78,pdf:"modulo-08.pdf",p:[2,15,27,40,53,65],
+ r:["Atividades de matemática para o 2º ano.","Contas, números e exercícios para treinar.","Um passo além depois do 1º ano."]}
+];
+const IC={
+pencil:'<path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 013 3L7 19l-4 1 1-4z"/>',
+book:'<path d="M2 4h6a4 4 0 014 4v13a3 3 0 00-3-3H2z"/><path d="M22 4h-6a4 4 0 00-4 4v13a3 3 0 013-3h7z"/>',
+gift:'<rect x="3" y="8" width="18" height="4"/><path d="M12 8v13M19 12v9H5v-9M7.5 8a2.5 2.5 0 010-5C11 3 12 8 12 8s1-5 4.5-5a2.5 2.5 0 010 5"/>',
+file:'<path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/><path d="M14 2v6h6M8 13h8M8 17h5"/>',
+print:'<path d="M6 9V2h12v7M6 18H4a2 2 0 01-2-2v-5a2 2 0 012-2h16a2 2 0 012 2v5a2 2 0 01-2 2h-2"/><rect x="6" y="14" width="12" height="8"/>',
+play:'<path d="M7 4l13 8-13 8z"/>',search:'<circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/>',
+home:'<path d="M3 11l9-8 9 8v10a1 1 0 01-1 1h-5v-7H9v7H4a1 1 0 01-1-1z"/>',
+tool:'<path d="M14.7 6.3a4 4 0 005 5L21 12.6 12.6 21a2.1 2.1 0 01-3-3L18 9.7"/><path d="M14.7 6.3L11 10l3 3 3.7-3.7"/>',
+heart:'<path d="M20.8 4.6a5.5 5.5 0 00-7.8 0L12 5.7l-1-1.1a5.5 5.5 0 00-7.8 7.8l1 1L12 21l7.8-7.6 1-1a5.5 5.5 0 000-7.8z"/>',
+back:'<path d="M19 12H5M12 19l-7-7 7-7"/>',down:'<path d="M12 3v12M7 10l5 5 5-5M4 21h16"/>',
+ext:'<path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6M15 3h6v6M10 14L21 3"/>',check:'<path d="M20 6L9 17l-5-5"/>'};
+const ic=n=>`<svg viewBox="0 0 24 24" aria-hidden="true">${IC[n]}</svg>`;
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+document.querySelectorAll("[data-i]").forEach(e=>e.innerHTML=ic(e.dataset.i));
+let st={read:{},fav:{},rot:{},stars:{}};
+try{const s=localStorage.getItem("klb2");if(s)Object.assign(st,JSON.parse(s))}catch(e){}
+const save=()=>{try{localStorage.setItem("klb2",JSON.stringify(st))}catch(e){}};
+const done=()=>MODS.filter(m=>st.read[m.id]).length;
+const idx=id=>MODS.findIndex(m=>m.id===id);
+const nextMod=()=>MODS.find(m=>!st.read[m.id]);
+
+function card(m,i){
+ return `<article class="paper " data-go="#/modulo/${m.id}">
+ <div class="cov"><img src="img/${m.id}-capa.jpg" alt="Capa ${m.t}" loading="lazy">
+ <button class="heart ${st.fav[m.id]?'on':''}" data-fav="${m.id}" aria-label="Salvar">${ic('heart')}</button></div>
+ <div class="meta"><span class="label">Módulo ${i+1} · ${m.pg} págs</span><h3>${m.t}</h3></div></article>`;
+}
+function render(){
+ const q="";
+ const L=MODS.map((m,i)=>[m,i]).filter(([m])=>!q||(m.t+" "+m.r.join(" ")).toLowerCase().includes(q));
+ $("#grid").innerHTML=L.map(([m,i])=>card(m,i)).join("");
+ $("#none").classList.toggle("hide",L.length>0);
+ $("#modC").textContent=L.length+(L.length===1?" módulo":" módulos");
+ const S=MODS.map((m,i)=>[m,i]).filter(([m])=>st.fav[m.id]);
+ $("#gridS").innerHTML=S.map(([m,i])=>card(m,i)).join("");
+ $("#savNone").classList.toggle("hide",S.length>0);
+ $("#savC").textContent=S.length+(S.length===1?" salvo":" salvos");
+ $("#bonusPill").textContent=PDF_BONUS?"🎁 Toque para abrir":"⏳ Em breve";
+}
+function detail(m){
+ const i=idx(m.id),pv=MODS[i-1],nx=MODS[i+1],d=!!st.read[m.id];
+ const imgs=[{s:`img/${m.id}-capa.jpg`,c:"Capa"}].concat(m.p.map(p=>({s:`img/${m.id}-p${p}.jpg`,c:"Página "+p})));
+ $("#v-det").innerHTML=`<button class="back" data-go="#/">${ic('back')} Voltar</button><br>
+ <span class="label">Módulo ${i+1} · ${m.pg} páginas</span><h1>${m.t}</h1>
+ <ul class="sum">${m.r.map((x,k)=>`<li><b>${k+1}</b>${x}</li>`).join("")}</ul>
+ <section style="padding-top:22px"><div class="sec-h"><h2>Veja por dentro</h2><span>${imgs.length} imagens</span></div>
+ <div class="strip" data-strip>${imgs.map((g,k)=>`<figure data-lb="${k}"><img src="${g.s}" alt="${g.c}" loading="lazy"><figcaption>${g.c}</figcaption></figure>`).join("")}</div>
+ <p class="hint">Deslize para o lado e toque numa imagem para ampliar.</p></section>
+ <div class="actions"><a class="btn" href="${m.pdf}" target="_blank" rel="noopener">${ic('ext')} Abrir PDF</a>
+ <a class="btn light" href="${m.pdf}" download>${ic('down')} Baixar</a></div>
+ <div class="pn">${pv?`<button data-go="#/modulo/${pv.id}"><small>← ANTERIOR</small>${pv.t}</button>`:`<span></span>`}${nx?`<button data-go="#/modulo/${nx.id}"><small>PRÓXIMO →</small>${nx.t}</button>`:`<span></span>`}</div>`;
+ window._imgs=imgs;
+}
+function bonus(){
+ const imgs=[{s:"img/bonus-capa.jpg",c:"Capa do bônus"},{s:"img/branco.jpg",c:"Folha extra"}];
+ $("#v-det").innerHTML=`<button class="back" data-go="#/">${ic('back')} Voltar</button><br>
+ <span class="label">🎁 Seu bônus aqui</span><h1>Treine sua Mente: Ginástica Mental Infantil</h1>
+ <ul class="sum"><li><b>1</b>Jogos e atividades para desenvolver memória, atenção, criatividade e raciocínio.</li><li><b>2</b>Um presente para a diversão continuar depois da caligrafia.</li><li><b>3</b>${PDF_BONUS?"Já está liberado, é só abrir o PDF.":"O PDF está chegando em breve."}</li></ul>
+ <section style="padding-top:22px"><div class="sec-h"><h2>Veja por dentro</h2><span>${imgs.length} imagens</span></div>
+ <div class="strip">${imgs.map((g,k)=>`<figure data-lb="${k}"><img src="${g.s}" alt="${g.c}"><figcaption>${g.c}</figcaption></figure>`).join("")}</div></section>
+ <div class="actions">
+ ${PDF_BONUS?`<a class="btn green" href="${PDF_BONUS}" target="_blank" rel="noopener">${ic('ext')} Abrir bônus</a>`:`<a class="btn" aria-disabled="true">⏳ Bônus em breve</a>`}
+ <a class="btn light" href="modulo-02.pdf" download>${ic('down')} Baixar folha extra (Alfabeto Cursivo)</a></div>`;
+ window._imgs=imgs;
+}
+function route(){
+ const h=location.hash||"#/";const [,a,b]=h.split("/");
+ ["home","tools","saved","det"].forEach(v=>$("#v-"+v).classList.add("hide"));
+ let k="home";
+ if(a==="modulo"&&MODS.find(m=>m.id===b)){detail(MODS.find(m=>m.id===b));$("#v-det").classList.remove("hide");k="";window.scrollTo(0,0)}
+ else if(a==="bonus"){bonus();$("#v-det").classList.remove("hide");k="";window.scrollTo(0,0)}
+ else if(a==="ferramentas"){$("#v-tools").classList.remove("hide");k="tools";window.scrollTo(0,0)}
+ else if(a==="salvos"){$("#v-saved").classList.remove("hide");k="saved";window.scrollTo(0,0)}
+ else{$("#v-home").classList.remove("hide");if(a==="guia"){k="guia";setTimeout(()=>$("#modulos").scrollIntoView({behavior:"smooth"}),30)}else window.scrollTo(0,0)}
+ $$(".bar button").forEach(x=>x.classList.toggle("on",x.dataset.k===k));
+}
+let cur=0;
+function lb(n){const g=window._imgs;cur=(n+g.length)%g.length;$("#lb").innerHTML=`<img src="${g[cur].s}" alt=""><div class="lb"><button data-lbn="-1">◀</button><span>${g[cur].c} · ${cur+1}/${g.length}</span><button data-lbn="1">▶</button></div><div class="lb"><button data-lbx style="margin-left:auto">Fechar</button></div>`;if(!$("#lb").open)$("#lb").showModal()}
+document.addEventListener("click",e=>{
+ const f=e.target.closest("[data-fav]");if(f){e.stopPropagation();const id=f.dataset.fav;st.fav[id]=!st.fav[id];save();render();return}
+ const r=e.target.closest("[data-read]");if(r){const id=r.dataset.read;st.read[id]=!st.read[id];save();render();detail(MODS.find(m=>m.id===id));return}
+ const l=e.target.closest("[data-lb]");if(l){lb(+l.dataset.lb);return}
+ const n=e.target.closest("[data-lbn]");if(n){lb(cur+ +n.dataset.lbn);return}
+ if(e.target.closest("[data-lbx]")||e.target===$("#lb")){$("#lb").close();return}
+ const g=e.target.closest("[data-go]");if(g){e.preventDefault();const t=g.dataset.go;if(location.hash===t||(t==="#/"&&!location.hash))route();else location.hash=t}
+});
+window.addEventListener("hashchange",route);
+$$("#rot input").forEach((c,i)=>{c.checked=!!st.rot[i];c.onchange=()=>{st.rot[i]=c.checked;save()}});
+$("#rotClr").onclick=()=>{st.rot={};save();$$("#rot input").forEach(c=>c.checked=false)};
+$("#stars").innerHTML=["Seg","Ter","Qua","Qui","Sex","Sáb","Dom"].map((d,i)=>`<div><button data-star="${i}" aria-label="${d}">⭐</button><small>${d}</small></div>`).join("");
+function paint(){let n=0;$$("#stars button").forEach((b,i)=>{const o=!!st.stars[i];b.classList.toggle("on",o);if(o)n++});$("#starC").textContent=n+(n===1?" estrela":" estrelas")}
+$("#stars").addEventListener("click",e=>{const b=e.target.closest("[data-star]");if(!b)return;const i=b.dataset.star;st.stars[i]=!st.stars[i];save();paint()});
+paint();render();route();
+</script>
+</body>
+</html>
